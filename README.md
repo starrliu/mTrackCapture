@@ -138,7 +138,7 @@ UHF RFID读写器提供了修改RFID的ID的功能。（发卡器软件：）
 >>> ssh root@impinj-13-f7-dc  #密码: impinj
 >>> show network ntp
 ```
-出现xxx即为同步成功。
+出现`NtpServerStatic1State='Synchronized'`即为同步成功。
 
 2. 试采集，检查是否正确收到了RFID数据和图像数据。
 
