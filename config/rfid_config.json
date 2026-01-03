@@ -1,0 +1,10 @@
+{
+    "hostName": "impinj-13-f7-dc",
+    "antennaPorts": [1,2,3,4],
+    "rfMode": 1,
+    "searchMode": 6,
+    "session": 1,
+    "epcLength": 96,
+    "epcPrefix": "",
+    "epcSuffix": ""
+  }
