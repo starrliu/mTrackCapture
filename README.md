@@ -17,7 +17,7 @@
 在项目根目录下执行：
 
 ```bash
-conda create -n mtrack_collect python=3.11
+conda create -n mtrack_collect python=3.10
 conda activate mtrack_collect
 pip install -r requirements.txt
 ```
